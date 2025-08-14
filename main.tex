@@ -1,0 +1,110 @@
+\documentclass[a4paper,10pt]{article}
+
+% --- PACKAGES ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{geometry}
+\usepackage{parskip}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{textcomp}
+\usepackage{enumitem}
+
+% --- LAYOUT ---
+\geometry{top=1.5cm,bottom=1.5cm,left=1.5cm,right=1.5cm}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\Large\bfseries}{}{0pt}{}[\vspace{0.5ex}]
+\setlist{nosep,leftmargin=*}
+\hypersetup{
+  pdfauthor={First Last},
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=black,
+  citecolor=black
+}
+
+% --- EDIT THESE FIELDS ---
+\newcommand{\CandidateName}{First Last}
+\newcommand{\CandidateTitle}{Product Designer \textbar\ UI/UX Engineer}
+\newcommand{\CityCountry}{City, Country}
+\newcommand{\Email}{first.last@example.com}
+\newcommand{\Phone}{+00 00000-0000}
+\newcommand{\LinkedIn}{linkedin.com/in/firstlast}
+\newcommand{\Portfolio}{example.com/portfolio}
+\newcommand{\GitHub}{github.com/firstlast}
+
+\begin{document}
+
+% --- HEADER ---
+\begin{center}
+  {\LARGE\bfseries \CandidateName}\\[-1pt]
+  {\normalsize \CandidateTitle}\\[2pt]
+  \CityCountry \textbullet\ \href{mailto:\Email}{\Email} \textbullet\ \href{tel:+0000000000}{\Phone}
+  \textbullet\ \href{https://\LinkedIn}{\LinkedIn} \textbullet\ \href{https://\Portfolio}{\Portfolio}
+\end{center}
+
+% --- OPTIONAL SUMMARY (uncomment if desired) ---
+% \section{Summary}
+% Designer focused on user-centered product development, rapid prototyping, and measurable outcomes.
+% Experienced across discovery, IA, design systems, and front-end implementation.
+
+\section{Education}
+\textbf{Bachelor's in Digital Design} \hfill 2019--2023\\
+University Name, City, Country\\
+Relevant coursework: Human-Computer Interaction, Information Architecture, Web Development
+
+\section{Leadership Activities}
+\textbf{Design Club, University} \hfill City, Country \hfill 2022--2023\\
+President\\[-6pt]
+\begin{itemize}
+  \item Organized weekly critiques and workshops reaching 100+ students; partnered with local startups for design challenges.
+  \item Launched a mentorship program pairing juniors with seniors, improving portfolio quality and placement rates.
+\end{itemize}
+
+\section{Experience}
+
+\textbf{Acme Labs} \textemdash\ Product Designer \hfill Remote \textbar\ 2023--Present\\[-6pt]
+\begin{itemize}
+  \item Led end-to-end design for onboarding and billing; increased activation by 18\% and reduced time-to-value by 25\%.
+  \item Built modular design system (tokens, components) improving designer–developer handoff and cutting rework by 30\%.
+  \item Instrumented analytics and ran A/B tests on navigation and pricing; informed roadmap with evidence-based insights.
+\end{itemize}
+
+\textbf{Globex Corporation} \textemdash\ UI/UX Designer \hfill City, Country \textbar\ 2021--2023\\[-6pt]
+\begin{itemize}
+  \item Shipped responsive web experiences for B2B tools; improved task success rate from 62\% to 86\% via IA and microcopy.
+  \item Conducted user interviews and usability tests; synthesized findings into actionable opportunity backlogs.
+  \item Collaborated with engineering to implement accessible patterns meeting WCAG 2.1 AA.
+\end{itemize}
+
+\textbf{State University} \textemdash\ Design Intern \hfill City, Country \textbar\ 2020--2021\\[-6pt]
+\begin{itemize}
+  \item Produced wireframes, prototypes, and visual assets for departmental sites; standardized component specs.
+  \item Documented CMS content models and page templates to streamline updates across 10+ sites.
+\end{itemize}
+
+\section{Skills}
+\textbf{Design}: Product Design, UI/UX, Interaction Design, Information Architecture, Prototyping, Design Systems\\
+\textbf{Tools}: Figma, Webflow, Adobe CC, FigJam, GA4, Hotjar\\
+\textbf{Dev (foundational)}: HTML, CSS, JavaScript\\
+\textbf{Research \& Data}: User Interviews, Usability Testing, A/B Testing, Funnel/Retention Analysis\\
+\textbf{Languages}: English (fluent), Portuguese (native)
+
+% --- OPTIONAL PROJECTS (uncomment if desired) ---
+% \section{Selected Projects}
+% \textbf{SaaS Dashboard Redesign} \hfill Case study: \href{https://example.com}{example.com}\\
+% Simplified navigation and introduced usage insights; +22\% feature adoption, -15\% support tickets.
+%
+% \textbf{E-commerce Checkout Optimization}\\
+% Reduced checkout steps and clarified fees; +12\% conversion, +9\% AOV after two experiment cycles.
+
+% --- OPTIONAL CERTIFICATIONS (uncomment if desired) ---
+% \section{Certifications}
+% Google UX Design (Coursera) \hfill 2024\\
+% Webflow Layout \& CMS \hfill 2023\\
+% Figma: Design Systems \hfill 2023
+
+\end{document}
